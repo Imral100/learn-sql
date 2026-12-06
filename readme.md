@@ -8,4 +8,5 @@ PostgreSQL öğrenme günlüğüm. Her şema basitten karmaşığa doğru aşama
 
 - `employee-manager/`: self-referencing ilişki ve self-join.
 
+- `customer-orders/`: çoktan çoka (many-to-many) ilişki, ara tablo (junction table), composite primary key.
 > Bu dosya tamamlanacak.
